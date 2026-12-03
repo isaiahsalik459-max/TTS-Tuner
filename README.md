@@ -1,2 +1,100 @@
-# TTS-Tuner
-TTS - The Tune Specialist: the all-in-one Windows PC tuner. Smoother games, faster internet, a working mic and a protected PC in one app. Gaming Mode, Game Boosts, Overclock, Fix Internet, free VPN, Mic Fix, RAM Boost and more. Every change can be undone.
+![TTS - The Tune Specialist](tts-banner.png)
+
+# TTS - The Tune Specialist
+
+**The all-in-one Windows PC tuner.** Smoother games, faster internet, a working mic, a clean and protected PC, all from one app.
+
+Every change Tune Specialist makes is saved first, so you can put your PC back to how it was with one click.
+
+### [⬇ Download the newest version](https://github.com/isaiahadeyemi138-netizen/TTS-The-Tune-Specialist/releases/latest/download/TuneSpecialist.exe)
+
+---
+
+## ✨ Features
+
+### 🎮 Gaming
+- **Gaming Mode**: switches Windows to its best-performance settings for games. One click to turn it on, one click to reset.
+- **Game Boosts** `VIP+`: finds every game you have installed (Steam, Epic Games, Riot, Roblox, Minecraft, Battle.net, EA and more) and gives each one its own boosts:
+  - runs the game on your strongest graphics card
+  - gives the game High CPU priority
+  - turns off fullscreen optimizations to cut input lag
+  - game-specific settings (e.g. VSync off and unlocked FPS for Fortnite and Minecraft)
+  - the best in-game settings for each game
+- **Overclock 1 / 2 / 3**: lets your processor boost harder and stay at full speed instead of saving power. Mode 1 is free, modes 2 and 3 are `VIP+`.
+- **Game Check**: "Can I run it?", a list of the games your PC can handle, and a rating for your PC.
+
+### 🌐 Internet
+- **Fix Internet**: tests DNS servers and connection settings, then keeps only the one that is really faster (ping, jitter and DNS speed are all measured).
+- **Tune Specialist VPN**: free VPN servers built into the app, no account or login needed.
+
+### ⚡ Speed & cleaning
+- **RAM Boost**: frees memory from background apps. Your game and the app you're using are never touched.
+- **Cleaner**: removes temp files and other junk.
+- **Startup Apps**: choose what starts with Windows.
+- **Drivers**: finds driver updates for your graphics card and other parts.
+
+### 🎙️ Mic Fix
+Glitchy, robotic, quiet or silent mic? Mic Fix:
+- finds the problem (muted, too quiet, wrong default mic, blocked by privacy settings, old driver, too many virtual audio apps)
+- resets your inputs and Windows audio
+- reinstalls your mic's driver
+- checks Windows Update for audio driver updates
+
+### 🛡️ Protect
+- **Security Guard**: checks antivirus, firewall, Windows Update and other protections.
+- **Account Guard**: looks for programs that steal Discord, Steam, Epic and Roblox logins.
+- **Diagnosis**: finds crashes, a full drive and other things that slow your PC down.
+
+### 👑 VIP+
+- Game Boosts for every installed game
+- Overclock modes 2 and 3
+- Extra Gaming Mode boosts and **Live Boost** (your game gets priority while you play)
+- Auto RAM Boost, Auto Game Mode, Auto Clean and Auto Scan
+- Premium themes
+
+### 🔄 Always up to date
+Tune Specialist updates itself. When a new version comes out, it downloads and installs it automatically. Every update is signed, so only real Tune Specialist updates are ever installed.
+
+---
+
+## 🚀 Getting started
+
+1. **[Download TuneSpecialist.exe](https://github.com/isaiahadeyemi138-netizen/TTS-The-Tune-Specialist/releases/latest/download/TuneSpecialist.exe)**
+2. Open it and click **Yes** when Windows asks for Administrator rights. The app needs them to change system settings.
+3. Create an account or sign in with Google.
+4. Start with **Gaming Mode** and **Fix Internet**, then explore the rest.
+
+**Needs:** Windows 10 or 11 (64-bit).
+
+---
+
+## ❓ FAQ
+
+**Windows says "Windows protected your PC". Is it safe?**
+That happens with new apps that aren't widely downloaded yet. Click **More info → Run anyway**.
+
+**Can I undo what it changes?**
+Yes. Gaming Mode, Fix Internet, Overclock and Game Boosts all have a Reset or Undo button. **Settings → Reset everything** puts internet and gaming settings back in one go.
+
+**Does Overclock damage my PC?**
+No. It doesn't change voltages or go past the speeds your processor's maker allows. It keeps your CPU boosting instead of saving power, so your PC uses more power and runs warmer. Mode 3 makes the CPU run at full speed all the time; use it on a PC with good cooling and switch it off when you're done.
+
+**Why does my antivirus warn about it?**
+Tune Specialist changes system settings and updates itself, which some antivirus programs find suspicious. It only does what you press.
+
+**How do I get VIP+?**
+Open **VIP+ Store** in the app, or redeem a key with **Redeem key** at the top.
+
+---
+
+## 📬 Contact
+
+Questions, problems or VIP+ keys: **isaiahadeyemi138@gmail.com**
+
+---
+
+## ⚖️ Copyright
+
+© 2026 **Isaiah Salik-Adeyemi**. All rights reserved.
+
+Tune Specialist, including its code, design, name, logo and VIP+ system, is owned by Isaiah Salik-Adeyemi. You may download and use it for personal use under the Terms of Service shown in the app. Copying, changing, re-uploading, reselling or reverse engineering it without written permission is not allowed.
