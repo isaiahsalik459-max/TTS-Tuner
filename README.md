@@ -8,6 +8,18 @@ Every change Tune Specialist makes is saved first, so you can put your PC back t
 
 ### [⬇ Download the newest version](https://github.com/isaiahsalik459-max/TTS-Tuner/releases/latest/download/TuneSpecialist.exe)
 
+📬 Questions, problems or VIP+: **thetunespecialist@gmail.com**
+
+---
+
+## 🆕 What's new in 3.9
+
+- **Guide page** with a short video on buying VIP+ and redeeming a key, plus what every menu does, the rules and the Terms
+- **NordVPN servers built in**: sign in once and 290+ servers in 140+ countries are ready
+- **Menu themes** and a **Compact menu**, and the menu now scrolls on small screens
+- **RAM Boost fixed**: no more "overflow" error
+- **New contact email:** thetunespecialist@gmail.com
+
 ---
 
 ## ✨ Features
@@ -27,6 +39,7 @@ Every change Tune Specialist makes is saved first, so you can put your PC back t
 - **Fix Internet**: finds the fastest DNS servers for where you live (worldwide ones plus the best local ones for your region), tests connection settings, then keeps only what is really faster.
 - **Ping Boost** `VIP+`: tests every server city (Frankfurt, London, Paris and more) for Fortnite, VALORANT, Apex, Rocket League, Overwatch 2, PUBG, CS2 and more, shows you the closest one and how to pick it in the game, then gives your game traffic priority, pauses background downloads and shows your live ping and packet loss while you play.
 - **Tune Specialist VPN**: free VPN servers built into the app, no account or login needed.
+- **NordVPN, built in**: sign in with your own NordVPN account once and 290+ servers in 140+ countries are ready straight away. Nothing to download.
 
 ### ⚡ Speed & cleaning
 - **RAM Boost**: frees memory from background apps. Your game and the app you're using are never touched.
@@ -57,6 +70,12 @@ Glitchy, robotic, quiet or silent mic? Mic Fix:
 - Extra Gaming Mode boosts and **Live Boost** (your game gets priority while you play)
 - Auto RAM Boost, Auto Game Mode, Auto Clean and Auto Scan
 - Premium themes
+
+### 📖 Guide
+A **Guide** page right at the top of the menu: a short video showing how to buy VIP+ and redeem a key, what every menu does, the rules, the Terms of Service and who makes Tune Specialist.
+
+### 🎨 Make it yours
+Accent colours, **menu themes** (Glass, Midnight, Neon, Gradient, Carbon, Sunset, Ocean or your own colour) and a **Compact menu**. The menu scrolls on small screens.
 
 ### 🔄 Always up to date
 Tune Specialist updates itself. When a new version comes out, it downloads and installs it automatically. Every update is signed, so only real Tune Specialist updates are ever installed.
@@ -89,13 +108,23 @@ No. It doesn't change voltages or go past the speeds your processor's maker allo
 Tune Specialist changes system settings and updates itself, which some antivirus programs find suspicious. It only does what you press.
 
 **How do I get VIP+?**
-Open **VIP+ Store** in the app, or redeem a key with **Redeem key** at the top.
+Open **VIP+ Store** in the app and pick a plan, then email **thetunespecialist@gmail.com** to pay. You get your own key: press **Redeem key** at the top, paste it and press **Unlock VIP+**. The **Guide** page has a short video showing every step.
+
+**Where can I buy a key?**
+Only from **thetunespecialist@gmail.com**. Keys sold anywhere else are fake or stolen. We will never ask for your password.
 
 ---
 
 ## 📬 Contact
 
-Questions, problems or VIP+ keys: **isaiahadeyemi138@gmail.com**
+Questions, problems, bug reports, ideas or VIP+ keys:
+
+### ✉️ thetunespecialist@gmail.com
+
+| The team | |
+|---|---|
+| **Isaiah Salik-Adeyemi** | Founder & owner |
+| **Khaild Muhammed** | Co-founder |
 
 ---
 
@@ -104,4 +133,3 @@ Questions, problems or VIP+ keys: **isaiahadeyemi138@gmail.com**
 © 2026 **Isaiah Salik-Adeyemi**. All rights reserved.
 
 Tune Specialist, including its code, design, name, logo and VIP+ system, is owned by Isaiah Salik-Adeyemi. You may download and use it for personal use under the Terms of Service shown in the app. Copying, changing, re-uploading, reselling or reverse engineering it without written permission is not allowed.
-
