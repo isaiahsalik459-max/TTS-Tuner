@@ -1,7 +1,5 @@
 ![TTS - The Tune Specialist](tts-banner.png)
 
-![TTS - The Tune Specialist](tts-banner.png)
-
 # TTS - The Tune Specialist
 
 **The all-in-one Windows PC tuner.** Smoother games, faster internet, a working mic, a clean and protected PC, all from one app.
