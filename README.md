@@ -1,12 +1,14 @@
 ![TTS - The Tune Specialist](tts-banner.png)
 
+![TTS - The Tune Specialist](tts-banner.png)
+
 # TTS - The Tune Specialist
 
 **The all-in-one Windows PC tuner.** Smoother games, faster internet, a working mic, a clean and protected PC, all from one app.
 
 Every change Tune Specialist makes is saved first, so you can put your PC back to how it was with one click.
 
-### [⬇ Download the newest version](https://github.com/isaiahadeyemi138-netizen/TTS-The-Tune-Specialist/releases/latest/download/TuneSpecialist.exe)
+### [⬇ Download the newest version](https://github.com/isaiahsalik459-max/TTS-Tuner/releases/latest/download/TuneSpecialist.exe)
 
 ---
 
@@ -24,7 +26,8 @@ Every change Tune Specialist makes is saved first, so you can put your PC back t
 - **Game Check**: "Can I run it?", a list of the games your PC can handle, and a rating for your PC.
 
 ### 🌐 Internet
-- **Fix Internet**: tests DNS servers and connection settings, then keeps only the one that is really faster (ping, jitter and DNS speed are all measured).
+- **Fix Internet**: finds the fastest DNS servers for where you live (worldwide ones plus the best local ones for your region), tests connection settings, then keeps only what is really faster.
+- **Ping Boost** `VIP+`: tests every server city (Frankfurt, London, Paris and more) for Fortnite, VALORANT, Apex, Rocket League, Overwatch 2, PUBG, CS2 and more, shows you the closest one and how to pick it in the game, then gives your game traffic priority, pauses background downloads and shows your live ping and packet loss while you play.
 - **Tune Specialist VPN**: free VPN servers built into the app, no account or login needed.
 
 ### ⚡ Speed & cleaning
@@ -40,12 +43,17 @@ Glitchy, robotic, quiet or silent mic? Mic Fix:
 - reinstalls your mic's driver
 - checks Windows Update for audio driver updates
 
-### 🛡️ Protect
+### 🛡️ Antivirus & Protect
+- **Antivirus**: Tune Specialist's own engine looks inside programs for account stealers, remote-control malware, ransomware tricks and fake files, and double-checks with the Microsoft Defender engine. Threats go to quarantine, where you can restore or delete them.
+- **Live Shield** `VIP+`: checks every new download the moment it lands and blocks threats before you open them.
 - **Security Guard**: checks antivirus, firewall, Windows Update and other protections.
 - **Account Guard**: looks for programs that steal Discord, Steam, Epic and Roblox logins.
 - **Diagnosis**: finds crashes, a full drive and other things that slow your PC down.
 
 ### 👑 VIP+
+**$9.99 a month · $59.99 a year · $399.99 lifetime**
+- Ping Boost with real server cities and Auto node
+- Antivirus Live Shield
 - Game Boosts for every installed game
 - Overclock modes 2 and 3
 - Extra Gaming Mode boosts and **Live Boost** (your game gets priority while you play)
@@ -59,7 +67,7 @@ Tune Specialist updates itself. When a new version comes out, it downloads and i
 
 ## 🚀 Getting started
 
-1. **[Download TuneSpecialist.exe](https://github.com/isaiahadeyemi138-netizen/TTS-The-Tune-Specialist/releases/latest/download/TuneSpecialist.exe)**
+1. **[Download TuneSpecialist.exe](https://github.com/isaiahsalik459-max/TTS-Tuner/releases/latest/download/TuneSpecialist.exe)**
 2. Open it and click **Yes** when Windows asks for Administrator rights. The app needs them to change system settings.
 3. Create an account or sign in with Google.
 4. Start with **Gaming Mode** and **Fix Internet**, then explore the rest.
@@ -98,3 +106,4 @@ Questions, problems or VIP+ keys: **isaiahadeyemi138@gmail.com**
 © 2026 **Isaiah Salik-Adeyemi**. All rights reserved.
 
 Tune Specialist, including its code, design, name, logo and VIP+ system, is owned by Isaiah Salik-Adeyemi. You may download and use it for personal use under the Terms of Service shown in the app. Copying, changing, re-uploading, reselling or reverse engineering it without written permission is not allowed.
+
